@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Betting Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIGN IN / SIGN UP -->
+<div class="box" id="authBox">
+    <h2 id="authTitle">Sign In</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="email" id="email" placeholder="Email" class="hidden">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Submit</button>
+    <p id="toggleText">
+        Don't have an account?
+        <span onclick="toggleAuth()">Sign Up</span>
+    </p>
+</div>
+
+<!-- LEVEL SELECTION -->
+<div class="box hidden" id="levelBox">
+    <h2>Select Level</h2>
+    <button onclick="startQuiz('easy')">Easy</button>
+    <button onclick="startQuiz('medium')">Medium</button>
+    <button onclick="startQuiz('isospeed')">IsoSpeed</button>
+</div>
+
+<!-- QUIZ -->
+<div class="box hidden" id="quizBox">
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
